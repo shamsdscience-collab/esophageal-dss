@@ -4,7 +4,7 @@
 
 Analysis code for the article *"Patterns and Predictors of Surgery, Chemotherapy and Radiotherapy Combinations in Esophageal Cancer: A Population-Based Study with an Interpretable Prediction Tool"*.
 
-Muhammad Nomani Kabir (corresponding author, kabir@cse.uiu.ac.bd) and Md. Shamshuzzoha, Department of Computer Science and Engineering, United International University, Dhaka, Bangladesh.
+Muhammad Nomani Kabir and Md. Shamshuzzoha (corresponding author, mshamshuzzoha201066@mscse.uiu.ac.bd), Department of Computer Science and Engineering, United International University, Dhaka, Bangladesh.
 
 | Path | Contents |
 |---|---|
